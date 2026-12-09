@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="430" viewBox="0 0 980 430" role="img" aria-label="PriceFlow Dashboard Preview">
+  <rect width="980" height="430" rx="6" fill="#f5f7f5"/>
+  <rect x="0.5" y="0.5" width="979" height="429" rx="6" fill="none" stroke="#d4dcd6"/>
+
+  <!-- Header bar -->
+  <path d="M 6 0.5 H 974 A 5.5 5.5 0 0 1 979.5 6 V 44 H 0.5 V 6 A 5.5 5.5 0 0 1 6 0.5 Z" fill="#14532d"/>
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <text x="24" y="28" fill="#ffffff" font-size="14" font-weight="700">PriceFlow_Report.xlsx — Dashboard (реальные метрики прогона)</text>
+    <text x="956" y="27" text-anchor="end" fill="#bbf7d0" font-family="Consolas, monospace" font-size="11">5 ЛИСТОВ · LIVE FORMULAS · BARCHART</text>
+
+    <!-- 4 KPI Cards -->
+    <g transform="translate(24, 64)">
+      <rect x="0" y="0" width="222" height="86" rx="4" fill="#ffffff" stroke="#d4dcd6"/>
+      <text x="16" y="24" fill="#71717a" font-family="Consolas, monospace" font-size="10.5" font-weight="600">МАСТЕР-КАТАЛОГ</text>
+      <text x="16" y="54" fill="#18181b" font-family="Consolas, monospace" font-size="24" font-weight="700">12 SKU</text>
+      <text x="16" y="74" fill="#166534" font-size="11.5">В наличии: 11 · OOS: 1</text>
+
+      <rect x="236" y="0" width="222" height="86" rx="4" fill="#ffffff" stroke="#d4dcd6"/>
+      <text x="252" y="24" fill="#71717a" font-family="Consolas, monospace" font-size="10.5" font-weight="600">ОЧИСТКА И АНОМАЛИИ</text>
+      <text x="252" y="54" fill="#b45309" font-family="Consolas, monospace" font-size="24" font-weight="700">3 алерта</text>
+      <text x="252" y="74" fill="#52525b" font-size="11.5">Дублей: 1 · Валют: 2 · SKU: 2</text>
+
+      <rect x="472" y="0" width="222" height="86" rx="4" fill="#ffffff" stroke="#d4dcd6"/>
+      <text x="488" y="24" fill="#71717a" font-family="Consolas, monospace" font-size="10.5" font-weight="600">СРЕДНЯЯ МАРЖА</text>
+      <text x="488" y="54" fill="#14532d" font-family="Consolas, monospace" font-size="24" font-weight="700">26.6%</text>
+      <text x="488" y="74" fill="#52525b" font-size="11.5">Округление ...90 ₽ по категориям</text>
+
+      <rect x="708" y="0" width="224" height="86" rx="4" fill="#ffffff" stroke="#d4dcd6"/>
+      <text x="724" y="24" fill="#71717a" font-family="Consolas, monospace" font-size="10.5" font-weight="600">ОБЪЁМ СКЛАДА / ЭКОНОМИЯ</text>
+      <text x="724" y="54" fill="#18181b" font-family="Consolas, monospace" font-size="19" font-weight="700">1 545 876 ₽</text>
+      <text x="724" y="74" fill="#166534" font-size="11.5">Выгода выбора поставщика: ~606 216 ₽</text>
+    </g>
+
+    <!-- Left Chart Card -->
+    <rect x="24" y="168" width="660" height="238" rx="4" fill="#ffffff" stroke="#d4dcd6"/>
+    <text x="40" y="192" fill="#14532d" font-family="Consolas, monospace" font-size="11.5" font-weight="700">СРЕДНЯЯ ЗАКУПКА (■) VS РОЗНИЦА (■) ПО КАТЕГОРИЯМ</text>
+    <text x="40" y="224" fill="#18181b" font-size="12" font-weight="600">Электроника</text><rect x="176" y="210" width="249" height="11" rx="2" fill="#14532d"/><rect x="176" y="224" width="320" height="11" rx="2" fill="#4ade80"/><text x="504" y="228" fill="#52525b" font-family="Consolas, monospace" font-size="11">11,000 → 14,090 ₽</text><text x="40" y="270" fill="#18181b" font-size="12" font-weight="600">Комплектующие</text><rect x="176" y="256" width="205" height="11" rx="2" fill="#14532d"/><rect x="176" y="270" width="273" height="11" rx="2" fill="#4ade80"/><text x="457" y="274" fill="#52525b" font-family="Consolas, monospace" font-size="11">9,062 → 12,023 ₽</text><text x="40" y="316" fill="#18181b" font-size="12" font-weight="600">Периферия</text><rect x="176" y="302" width="118" height="11" rx="2" fill="#14532d"/><rect x="176" y="316" width="164" height="11" rx="2" fill="#4ade80"/><text x="348" y="320" fill="#52525b" font-family="Consolas, monospace" font-size="11">5,220 → 7,257 ₽</text><text x="40" y="362" fill="#18181b" font-size="12" font-weight="600">Аксессуары</text><rect x="176" y="348" width="51" height="11" rx="2" fill="#14532d"/><rect x="176" y="362" width="74" height="11" rx="2" fill="#4ade80"/><text x="258" y="366" fill="#52525b" font-family="Consolas, monospace" font-size="11">2,247 → 3,290 ₽</text>
+
+    <!-- Right Supplier Card -->
+    <rect x="700" y="168" width="256" height="238" rx="4" fill="#ffffff" stroke="#d4dcd6"/>
+    <text x="720" y="192" fill="#14532d" font-family="Consolas, monospace" font-size="11.5" font-weight="700">BEST SUPPLIER ROUTING</text>
+    <text x="720" y="224" fill="#18181b" font-size="12" font-weight="600">МегаСклад</text><text x="930" y="224" text-anchor="end" fill="#14532d" font-family="Consolas, monospace" font-size="12" font-weight="700">5 SKU (42%)</text><rect x="720" y="232" width="210" height="8" rx="2" fill="#e4ebe6"/><rect x="720" y="232" width="87" height="8" rx="2" fill="#166534"/><text x="720" y="268" fill="#18181b" font-size="12" font-weight="600">ТехноОпт</text><text x="930" y="268" text-anchor="end" fill="#14532d" font-family="Consolas, monospace" font-size="12" font-weight="700">7 SKU (58%)</text><rect x="720" y="276" width="210" height="8" rx="2" fill="#e4ebe6"/><rect x="720" y="276" width="122" height="8" rx="2" fill="#166534"/>
+    <text x="720" y="348" fill="#71717a" font-family="Consolas, monospace" font-size="10.5" font-weight="600">DIFF К ПРОШЛОМУ ДНЮ</text>
+    <text x="720" y="368" fill="#18181b" font-size="12">Новых: +3 · Выбыло: 1</text>
+    <text x="720" y="388" fill="#18181b" font-size="12">Рост цен: 5 · Снижение: 1</text>
+  </g>
+</svg>

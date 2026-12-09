@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="256" viewBox="0 0 1280 256" role="img" aria-label="PriceFlow Engine — Excel, CSV &amp; Google Sheets Reconciliation">
+  <!-- Clean financial-analytics off-white background -->
+  <rect width="1280" height="256" rx="6" fill="#f5f7f5"/>
+  <rect x="0.5" y="0.5" width="1279" height="255" rx="6" fill="none" stroke="#d4dcd6" stroke-width="1"/>
+
+  <!-- Forest spreadsheet-green top strip -->
+  <path d="M 6 0.5 H 1274 A 5.5 5.5 0 0 1 1279.5 6 V 8 H 0.5 V 6 A 5.5 5.5 0 0 1 6 0.5 Z" fill="#14532d"/>
+
+  <!-- Subtle tabular spreadsheet grid motif on right -->
+  <g transform="translate(946, 38)" font-family="'Consolas', monospace" font-size="10.5">
+    <rect x="0" y="0" width="280" height="180" rx="4" fill="#ffffff" stroke="#cbd5ce"/>
+    <rect x="0" y="0" width="280" height="26" rx="4" fill="#14532d"/>
+    <text x="12" y="17" fill="#ffffff" font-weight="700">SKU</text>
+    <text x="92" y="17" fill="#ffffff" font-weight="700">MIN (₽)</text>
+    <text x="172" y="17" fill="#ffffff" font-weight="700">DELTA</text>
+    <text x="232" y="17" fill="#ffffff" font-weight="700">FLAG</text>
+
+    <line x1="0" y1="56" x2="280" y2="56" stroke="#e4ebe6"/>
+    <text x="12" y="45" fill="#18181b" font-weight="600">AB-1001</text>
+    <text x="92" y="45" fill="#18181b">17 950</text>
+    <text x="172" y="45" fill="#166534">-0.3%</text>
+    <text x="232" y="45" fill="#166534">OK</text>
+
+    <rect x="1" y="57" width="278" height="30" fill="#fef2f2"/>
+    <line x1="0" y1="87" x2="280" y2="87" stroke="#e4ebe6"/>
+    <text x="12" y="76" fill="#18181b" font-weight="600">AB-1004</text>
+    <text x="92" y="76" fill="#18181b">8 950</text>
+    <text x="172" y="76" fill="#b91c1c">+1.7%</text>
+    <text x="232" y="76" fill="#b91c1c" font-weight="700">ALERT</text>
+
+    <line x1="0" y1="118" x2="280" y2="118" stroke="#e4ebe6"/>
+    <text x="12" y="107" fill="#18181b" font-weight="600">AB-1007</text>
+    <text x="92" y="107" fill="#18181b">11 900</text>
+    <text x="172" y="107" fill="#b45309">+25.3%</text>
+    <text x="232" y="107" fill="#b45309" font-weight="700">WARN</text>
+
+    <rect x="1" y="119" width="278" height="30" fill="#f0fdf4"/>
+    <line x1="0" y1="149" x2="280" y2="149" stroke="#e4ebe6"/>
+    <text x="12" y="138" fill="#18181b" font-weight="600">AB-1008</text>
+    <text x="92" y="138" fill="#18181b">3 850</text>
+    <text x="172" y="138" fill="#166534">-16.3%</text>
+    <text x="232" y="138" fill="#166534">DROP</text>
+
+    <text x="12" y="168" fill="#71717a" font-size="10">=SUMIF / =AVERAGEIF / =MIN / BarChart</text>
+  </g>
+
+  <!-- Main Typography -->
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Arial, sans-serif">
+    <text x="52" y="54" fill="#14532d" font-family="'Consolas', monospace" font-size="12" font-weight="700" letter-spacing="1.4">PYTHON ETL · OPENPYXL · GOOGLE APPS SCRIPT · CI</text>
+
+    <text x="52" y="106" fill="#18181b" font-size="40" font-weight="800" letter-spacing="-0.6">PriceFlow Engine</text>
+
+    <text x="52" y="138" fill="#52525b" font-size="16" font-weight="500">Очистка и сверка прайсов нескольких поставщиков, детектор аномалий и отчёты Excel / Sheets.</text>
+
+    <line x1="52" y1="170" x2="904" y2="170" stroke="#d4dcd6" stroke-width="1"/>
+
+    <g font-family="'Consolas', monospace" font-size="12" font-weight="700" fill="#14532d">
+      <text x="52"  y="200">01  ETL &amp; ОЧИСТКА</text>
+      <text x="266" y="200">02  СВЕРКА &amp; DIFF</text>
+      <text x="480" y="200">03  5-SHEET EXCEL</text>
+      <text x="692" y="200">04  GOOGLE SHEETS</text>
+    </g>
+
+    <g font-size="12.5" fill="#52525b">
+      <text x="52"  y="221">SKU, валюты, дубли, CP1251</text>
+      <text x="266" y="221">Best Supplier + выбросы</text>
+      <text x="480" y="221">Живые формулы и BarChart</text>
+      <text x="692" y="221">Apps Script + ЦБ РФ + Bot</text>
+    </g>
+  </g>
+</svg>

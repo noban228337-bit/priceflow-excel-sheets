@@ -1,0 +1,55 @@
+{
+  "total_raw_rows": 19,
+  "total_master_skus": 12,
+  "in_stock_skus": 11,
+  "out_of_stock_skus": 1,
+  "duplicates_merged": 1,
+  "currencies_converted": 2,
+  "homoglyphs_fixed": 2,
+  "anomalies_flagged": 3,
+  "new_skus": 3,
+  "price_up_skus": 5,
+  "price_down_skus": 1,
+  "removed_skus": 1,
+  "avg_margin_pct": 26.62,
+  "total_inventory_value_rub": 1545876.2,
+  "potential_savings_rub": 606216.25,
+  "category_stats": {
+    "Электроника": {
+      "count": 3.0,
+      "cost_sum": 33000.0,
+      "retail_sum": 42270.0,
+      "stock_sum": 38.0,
+      "avg_cost": 11000.0,
+      "avg_retail": 14090.0
+    },
+    "Комплектующие": {
+      "count": 3.0,
+      "cost_sum": 27186.25,
+      "retail_sum": 36070.0,
+      "stock_sum": 83.0,
+      "avg_cost": 9062.08,
+      "avg_retail": 12023.33
+    },
+    "Периферия": {
+      "count": 3.0,
+      "cost_sum": 15660.8,
+      "retail_sum": 21770.0,
+      "stock_sum": 53.0,
+      "avg_cost": 5220.27,
+      "avg_retail": 7256.67
+    },
+    "Аксессуары": {
+      "count": 3.0,
+      "cost_sum": 6740.0,
+      "retail_sum": 9870.0,
+      "stock_sum": 74.0,
+      "avg_cost": 2246.67,
+      "avg_retail": 3290.0
+    }
+  },
+  "supplier_wins": {
+    "МегаСклад": 5,
+    "ТехноОпт": 7
+  }
+}
